@@ -137,6 +137,7 @@ def render(d):
         th = "".join(f"<th>{e(x)}</th>" for x in d["head"])
         trs = "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in r) + "</tr>" for r in d["rows"])
         cls = "tbl compact" if d.get("compact") else "tbl"
+        if d.get("tiny"): cls += " tiny"
         return f'{head(d)}<table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{trs}</tbody></table>{foot(d)}'
     if t == "stats":
         cs = "".join(f'<div class="card stat"><div class="big">{e(n)}</div><h3>{e(l)}</h3>{f"<p>{e(s)}</p>" if s else ""}</div>' for n, l, s in d["stats"])
