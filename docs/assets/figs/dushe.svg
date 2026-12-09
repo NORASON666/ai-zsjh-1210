@@ -1,85 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" role="img" aria-label="同一個字，看上下文變成不同意思">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b8a"/></marker></defs>
 <rect width="1000" height="460" rx="18" fill="#fbfcff"/>
-<text x="39.0" y="94" font-size="18" font-weight="700" fill="#5c6b8a">進去之前：每個「毒」都是同一串數字</text>
-<text x="39.0" y="274" font-size="18" font-weight="700" fill="#5c6b8a">算完注意力：同一個字，變成三種意思</text>
-<rect x="39.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="65.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="65.0" y1="170" x2="65.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="39.0" y="290" width="52" height="52" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
-<text x="65.0" y="368" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
-<text x="65.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="97.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="123.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="97.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="123.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="155.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="181.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="181.0" y1="170" x2="181.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="155.0" y="290" width="52" height="52" rx="9" fill="#ffc9de" stroke="#be185d" stroke-width="2.5"/>
-<text x="181.0" y="368" font-size="17" font-weight="700" fill="#be185d" text-anchor="middle">咬</text>
-<text x="181.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="213.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="239.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="239.0" y1="170" x2="239.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="213.0" y="290" width="52" height="52" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
-<text x="239.0" y="368" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
-<text x="239.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="271.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="297.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="271.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="297.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="329.0" y="110" width="52" height="52" rx="9" fill="none" stroke="none" stroke-width="2"/>
-<text x="355.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">，</text>
-<rect x="329.0" y="290" width="52" height="52" rx="9" fill="none" stroke="none" stroke-width="2"/>
-<text x="355.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">，</text>
-<rect x="387.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="413.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="413.0" y1="170" x2="413.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="387.0" y="290" width="52" height="52" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
-<text x="413.0" y="368" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
-<text x="413.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="445.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="471.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="445.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="471.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
-<rect x="503.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="529.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
-<rect x="503.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="529.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
-<rect x="561.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="587.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">不</text>
-<rect x="561.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="587.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">不</text>
-<rect x="619.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="645.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
-<rect x="619.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="645.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
-<rect x="677.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="703.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">被</text>
-<rect x="677.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="703.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">被</text>
-<rect x="735.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="761.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="761.0" y1="170" x2="761.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="735.0" y="290" width="52" height="52" rx="9" fill="#c3e6ff" stroke="#1d4ed8" stroke-width="2.5"/>
-<text x="761.0" y="368" font-size="17" font-weight="700" fill="#1d4ed8" text-anchor="middle">毒液</text>
-<text x="761.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="793.0" y="110" width="52" height="52" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
-<text x="819.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<line x1="819.0" y1="170" x2="819.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
-<rect x="793.0" y="290" width="52" height="52" rx="9" fill="#ffc9de" stroke="#be185d" stroke-width="2.5"/>
-<text x="819.0" y="368" font-size="17" font-weight="700" fill="#be185d" text-anchor="middle">咬</text>
-<text x="819.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
-<rect x="851.0" y="110" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="877.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">死</text>
-<rect x="851.0" y="290" width="52" height="52" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
-<text x="877.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">死</text>
-<rect x="909.0" y="110" width="52" height="52" rx="9" fill="none" stroke="none" stroke-width="2"/>
-<text x="935.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">？</text>
-<rect x="909.0" y="290" width="52" height="52" rx="9" fill="none" stroke="none" stroke-width="2"/>
-<text x="935.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">？</text>
-<text x="500.0" y="222.0" font-size="19" font-weight="700" fill="#2563c9" text-anchor="middle" paint-order="stroke" stroke="#fbfcff" stroke-width="14">注意力：每個字回頭看其他字，把「看到的」混進自己的數字</text>
+<text x="18.0" y="94" font-size="18" font-weight="700" fill="#5c6b8a">進去之前：七個「毒」都是同一串數字</text>
+<text x="18.0" y="274" font-size="18" font-weight="700" fill="#5c6b8a">算完注意力：同一個字，變成三種意思</text>
+<rect x="18.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="41.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">用</text>
+<rect x="18.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="41.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">用</text>
+<rect x="69.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="92.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="92.0" y1="164" x2="92.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="69.0" y="290" width="46" height="46" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
+<text x="92.0" y="362" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
+<text x="92.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="120.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="143.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="120.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="143.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="171.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="194.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">的</text>
+<rect x="171.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="194.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">的</text>
+<rect x="222.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="245.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="245.0" y1="164" x2="245.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="222.0" y="290" width="46" height="46" rx="9" fill="#c3e6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="245.0" y="362" font-size="17" font-weight="700" fill="#1d4ed8" text-anchor="middle">毒液</text>
+<text x="245.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="273.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="296.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="296.0" y1="164" x2="296.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="273.0" y="290" width="46" height="46" rx="9" fill="#ffc9de" stroke="#be185d" stroke-width="2.5"/>
+<text x="296.0" y="362" font-size="17" font-weight="700" fill="#be185d" text-anchor="middle">咬</text>
+<text x="296.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="324.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="347.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="347.0" y1="164" x2="347.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="324.0" y="290" width="46" height="46" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
+<text x="347.0" y="362" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
+<text x="347.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="375.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="398.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="375.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="398.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="426.0" y="110" width="46" height="46" rx="9" fill="none" stroke="none" stroke-width="2"/>
+<text x="449.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">，</text>
+<rect x="426.0" y="290" width="46" height="46" rx="9" fill="none" stroke="none" stroke-width="2"/>
+<text x="449.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">，</text>
+<rect x="477.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="500.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="500.0" y1="164" x2="500.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="477.0" y="290" width="46" height="46" rx="9" fill="#ffd8a8" stroke="#c2410c" stroke-width="2.5"/>
+<text x="500.0" y="362" font-size="17" font-weight="700" fill="#c2410c" text-anchor="middle">有毒</text>
+<text x="500.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="528.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="551.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="528.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="551.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">蛇</text>
+<rect x="579.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="602.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
+<rect x="579.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="602.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
+<rect x="630.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="653.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">不</text>
+<rect x="630.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="653.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">不</text>
+<rect x="681.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="704.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
+<rect x="681.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="704.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">會</text>
+<rect x="732.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="755.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">被</text>
+<rect x="732.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="755.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">被</text>
+<rect x="783.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="806.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="806.0" y1="164" x2="806.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="783.0" y="290" width="46" height="46" rx="9" fill="#c3e6ff" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="806.0" y="362" font-size="17" font-weight="700" fill="#1d4ed8" text-anchor="middle">毒液</text>
+<text x="806.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="834.0" y="110" width="46" height="46" rx="9" fill="#dfe4ee" stroke="none" stroke-width="2"/>
+<text x="857.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<line x1="857.0" y1="164" x2="857.0" y2="240" stroke="#5c6b8a" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="834.0" y="290" width="46" height="46" rx="9" fill="#ffc9de" stroke="#be185d" stroke-width="2.5"/>
+<text x="857.0" y="362" font-size="17" font-weight="700" fill="#be185d" text-anchor="middle">咬</text>
+<text x="857.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">毒</text>
+<rect x="885.0" y="110" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="908.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">死</text>
+<rect x="885.0" y="290" width="46" height="46" rx="9" fill="#ffffff" stroke="#c9d2e3" stroke-width="2"/>
+<text x="908.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">死</text>
+<rect x="936.0" y="110" width="46" height="46" rx="9" fill="none" stroke="none" stroke-width="2"/>
+<text x="959.0" y="146" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">？</text>
+<rect x="936.0" y="290" width="46" height="46" rx="9" fill="none" stroke="none" stroke-width="2"/>
+<text x="959.0" y="326" font-size="28" font-weight="900" fill="#13203a" text-anchor="middle" font-family="'Noto Serif TC','Songti TC',serif">？</text>
+<text x="500.0" y="219.0" font-size="19" font-weight="700" fill="#2563c9" text-anchor="middle" paint-order="stroke" stroke="#fbfcff" stroke-width="14">注意力：每個字回頭看其他字，把「看到的」混進自己的數字</text>
 <rect x="200.0" y="410" width="26" height="26" rx="6" fill="#ffd8a8" stroke="#c2410c" stroke-width="2"/><text x="236.0" y="430" font-size="18" fill="#13203a">形容詞：有毒的</text>
 <rect x="410.0" y="410" width="26" height="26" rx="6" fill="#ffc9de" stroke="#be185d" stroke-width="2"/><text x="446.0" y="430" font-size="18" fill="#13203a">動詞：去毒（咬）</text>
 <rect x="620.0" y="410" width="26" height="26" rx="6" fill="#c3e6ff" stroke="#1d4ed8" stroke-width="2"/><text x="656.0" y="430" font-size="18" fill="#13203a">名詞：毒液</text>

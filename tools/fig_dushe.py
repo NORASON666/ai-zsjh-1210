@@ -1,19 +1,19 @@
 # 產生 docs/assets/figs/dushe.svg：「毒蛇」句——同一個字，算完注意力後變成不同意思
 # 要換句子：改 SENT 與 ROLE（ROLE 只標「毒」的位置：字的索引 → 詞性）
 import os
-SENT = "毒蛇毒毒蛇，毒蛇會不會被毒毒死？"
-ROLE = {0: "形", 2: "動", 3: "形", 6: "形", 12: "名", 13: "動"}
+SENT = "用毒蛇的毒毒毒蛇，毒蛇會不會被毒毒死？"
+ROLE = {1: "形", 4: "名", 5: "動", 6: "形", 9: "形", 15: "名", 16: "動"}
 STY = {"形": ("#ffd8a8", "#c2410c", "有毒的"), "動": ("#ffc9de", "#be185d", "去毒（咬）"), "名": ("#c3e6ff", "#1d4ed8", "毒液")}
 SHORT = {"形": "有毒", "動": "咬", "名": "毒液"}
 F = "'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif"
 FS = "'Noto Serif TC','Songti TC',serif"
-W, BW, GAP = 1000, 52, 6
+W, BW, GAP = 1000, 46, 5
 x0 = (W - len(SENT) * (BW + GAP) + GAP) / 2
 Y1, Y2 = 110, 290
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} 460" font-family="{F}" role="img" aria-label="同一個字，看上下文變成不同意思">',
      '<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b8a"/></marker></defs>',
      f'<rect width="{W}" height="460" rx="18" fill="#fbfcff"/>',
-     f'<text x="{x0}" y="{Y1-16}" font-size="18" font-weight="700" fill="#5c6b8a">進去之前：每個「毒」都是同一串數字</text>',
+     f'<text x="{x0}" y="{Y1-16}" font-size="18" font-weight="700" fill="#5c6b8a">進去之前：七個「毒」都是同一串數字</text>',
      f'<text x="{x0}" y="{Y2-16}" font-size="18" font-weight="700" fill="#5c6b8a">算完注意力：同一個字，變成三種意思</text>']
 for i, ch in enumerate(SENT):
     x = x0 + i * (BW + GAP); cx = x + BW / 2
