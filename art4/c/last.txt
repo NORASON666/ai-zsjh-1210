@@ -1,0 +1,10 @@
+四張章節插圖已存到目前資料夾，都是 **1448 × 1086 像素、4:3 橫式 PNG**，採用圖片工具的原生尺寸，未另外放大。
+
+| 檔案 | 尺寸 | 對照參考圖的檢查結果 |
+|---|---|---|
+| [sec_think.png](/Volumes/WD2T/Projects/ai-zsjh-1210/art4/c/sec_think.png) | 1448 × 1086 | 六位老師各持一支手機，燈泡、問號與星星泡泡匯入中央的長條圖與圓餅圖。 |
+| [sec_answer.png](/Volumes/WD2T/Projects/ai-zsjh-1210/art4/c/sec_answer.png) | 1448 × 1086 | 兩位大人安裝兩台銀灰小主機。發光接線、兩排打勾日曆、筆電推車與拿扳手的機器人都清楚可見。 |
+| [sec_decisions.png](/Volumes/WD2T/Projects/ai-zsjh-1210/art4/c/sec_decisions.png) | 1448 × 1086 | 全像桌面以箭頭串起五個指定圖示。分岔路徑沿用參考圖右上方的位置，機器人指向藍色支線。 |
+| [sec_takeaway.png](/Volumes/WD2T/Projects/ai-zsjh-1210/art4/c/sec_takeaway.png) | 1448 × 1086 | 四位老師帶走裝有燈泡、放大鏡與拼圖片的紙袋。兩台主機留在左側桌上，機器人在門口揮手。 |
+
+已逐張目視檢查，未見可辨識的文字、數字、字母、亂碼、商標或明顯的手臉變形。四張的亮底、藍紫光效、金屬主機與白色機器人造型一致。鏡位沿用參考圖，整體偏正面 3D 透視，等角俯視感較弱。
